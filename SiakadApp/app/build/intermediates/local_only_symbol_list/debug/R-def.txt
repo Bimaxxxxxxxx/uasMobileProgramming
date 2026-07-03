@@ -1,0 +1,35 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color black
+color primary
+color primary_dark
+color white
+drawable search_bg
+id fabProfile
+id ivAvatar
+id ivDeveloper
+id progressBar
+id recyclerView
+id searchView
+id toolbar
+id tvAppSubtitle
+id tvAppTitle
+id tvClass
+id tvDeveloperNIM
+id tvDeveloperName
+id tvEmail
+id tvMajor
+id tvName
+id tvPhone
+id tvWebsite
+layout activity_detail
+layout activity_main
+layout activity_profile
+layout activity_splash
+layout item_student
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base.Theme.SiakadApp
+style Theme.SiakadApp
